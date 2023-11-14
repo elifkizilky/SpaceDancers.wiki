@@ -1,1 +1,1 @@
-* Meeting Notes (14.11.23)
+* [Meeting Notes (14.11.23)](https://github.com/elifkizilky/SpaceDancers/wiki/Meeting-Note-14.11.23)
